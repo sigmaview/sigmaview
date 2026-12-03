@@ -18,7 +18,7 @@
       "direccion": "cruce_abajo",
       "tipo": "RESOLUTORIO",
       "mensaje": "⚠️ BTC alcanzó $55,000 — nivel resolutorio L1. Re-evaluar escenarios.",
-      "fired": false
+      "fired": true
     },
     {
       "id": "anticipada_nivel_c_1x",
